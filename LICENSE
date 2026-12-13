@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 TCMC10S Reverse Engineering Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------
+NOTE ON THIRD-PARTY MATERIALS
+
+This repository contains only original code written for this project, plus
+implementations of public/open protocols (Bluetooth HCI, A2DP, SDP, L2CAP,
+MPEG-TS, HLS, Android public APIs). It intentionally includes NO vendor
+firmware images, NO vendor APKs, and NO closed-source binaries.
+
+Vendor package names, Activity names and kernel module names appear in the
+documentation solely as interoperability identifiers required to describe
+how the device works. They are factual identifiers, not vendor code.
+
+If you use this work, you are responsible for complying with the laws of your
+jurisdiction and with any licence terms that apply to hardware you own.

@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=1280">
+<style>
+body{background:#111;color:#eee;font-family:sans-serif;margin:0;padding:14px;font-size:20px}
+.row{padding:6px 0;border-bottom:1px solid #333}
+.ok{color:#4caf50}.no{color:#f44336}
+.card{background:linear-gradient(#2a2a3a,#1a1a24);border-radius:14px;box-shadow:0 4px 12px rgba(0,0,0,.6);padding:16px;margin:10px 0;width:260px;display:inline-block;vertical-align:top}
+.flexbox{display:flex;gap:10px}
+.fb{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+</style></head><body>
+<div id="out"></div>
+<div class="card"><div style="font-size:26px">客厅灯</div><div style="font-size:34px;color:#ffd54f">开</div></div>
+<div class="card"><div style="font-size:26px">温度</div><div style="font-size:34px;color:#4fc3f7">23.5°C</div></div>
+<div class="flexbox"><div style="background:#333;padding:10px;flex:1">flex-A</div><div style="background:#444;padding:10px;flex:1">flex-B</div></div>
+<div class="grid"><div style="background:#2b5">grid-1</div><div style="background:#56b">grid-2</div></div>
+<script>
+var L=[];function t(n,f){var r;try{r=f()}catch(e){r='err:'+e.message}L.push([n,r])}
+t('ES5 语法/JSON',function(){return JSON.stringify({a:[1,2]})?'OK':'NO'});
+t('CSS flexbox',function(){return CSS.supports?CSS.supports('display','flex')?'OK':'NO':'API无'});
+t('CSS Grid',function(){return CSS.supports?CSS.supports('display','grid')?'OK':'NO':'API无'});
+t('border-radius',function(){return CSS.supports?CSS.supports('border-radius','10px')?'OK':'NO':'API无'});
+t('box-shadow',function(){return CSS.supports?CSS.supports('box-shadow','0 2px 4px #000')?'OK':'NO':'API无'});
+t('gradient',function(){return CSS.supports?CSS.supports('background','linear-gradient(#fff,#000)')?'OK':'NO':'API无'});
+t('XMLHttpRequest',function(){return window.XMLHttpRequest?'OK':'NO'});
+t('WebSocket',function(){return window.WebSocket?'OK':'NO'});
+t('localStorage',function(){try{localStorage.setItem('a','1');return 'OK'}catch(e){return 'NO'}});
+t('requestAnimationFrame',function(){return window.requestAnimationFrame?'OK':'NO'});
+t('fetch API',function(){return window.fetch?'OK':'NO'});
+t('ES6 Promise',function(){return window.Promise?'OK':'NO'});
+t('ES6 const/let',function(){try{eval('const x=1;let y=2');return 'OK'}catch(e){return 'NO'}});
+t('touch events',function(){return 'ontouchstart' in window?'OK':'NO'});
+t('UA',function(){return navigator.userAgent.substring(0,90)});
+t('屏幕',function(){return screen.width+'x'+screen.height+' dpr'+window.devicePixelRatio});
+var h='';for(var i=0;i<L.length;i++){var v=''+L[i][1];var c=(v==='OK'||v.indexOf('OK')===0)?'ok':(v==='NO'?'no':'');h+='<div class="row '+c+'">'+L[i][0]+' = '+v+'</div>'}
+document.getElementById('out').innerHTML=h;
+</script></body></html>
